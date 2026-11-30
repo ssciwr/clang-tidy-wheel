@@ -35,7 +35,9 @@ jobs:
           - os: ubuntu-latest
             platform: "musllinux"
             arch: "x86_64"
-          - os: ubuntu-latest
+          # Ubuntu 26.04 Docker seccomp blocks 32-bit glibc socketcall:
+          # https://github.com/actions/runner-images/issues/15312
+          - os: ubuntu-24.04
             platform: "manylinux"
             arch: "i686"
           - os: ubuntu-latest
