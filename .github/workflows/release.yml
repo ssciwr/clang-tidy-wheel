@@ -18,7 +18,7 @@ on:
       deploy_to_testpypi:
         description: "Whether the build should be deployed to test.pypi.org instead of regular PyPI"
         required: true
-        default: false
+        default: true
 
 jobs:
   build-wheels:
